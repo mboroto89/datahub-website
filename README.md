@@ -2,7 +2,7 @@
 
 The marketing website for **Datahub ResearchKE** — an independent data and AI consulting practice based in Nairobi, Kenya.
 
-🌐 **Live site:** https://YOUR-USERNAME.github.io/datahub-website/
+🌐 **Live site:** https://mboroto89.github.io/datahub-website/
 
 ---
 
