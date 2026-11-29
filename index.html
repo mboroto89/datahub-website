@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Datahub ResearchKE — Data, AI & Capability Consulting</title>
-<meta name="description" content="Independent data, AI and capability consulting practice helping organizations turn fragmented data into decision infrastructure — and turn talented teams into high-performing ones. Based in Nairobi." />
+<title>Datahub Analytics and AI Consulting — Data, AI & Capability Consulting</title>
+<meta name="description" content="Datahub Analytics and AI Consulting Limited — an independent data, AI and capability consulting practice helping organizations turn fragmented data into decision infrastructure. Based in Nairobi, serving Africa and globally." />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect x='10' y='48' width='12' height='25' rx='2' fill='%230B1426'/%3E%3Crect x='26' y='34' width='12' height='39' rx='2' fill='%230B1426'/%3E%3Crect x='42' y='18' width='12' height='55' rx='2' fill='%23C8553D'/%3E%3Ccircle cx='48' cy='18' r='7' fill='%23C8553D'/%3E%3Ccircle cx='48' cy='18' r='3.5' fill='%23FAFAF7'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -45,8 +46,12 @@ a { color: inherit; text-decoration: none; transition: color 0.2s ease; cursor: 
 .eyebrow-line::before { content: ''; display: inline-block; width: 32px; height: 1px; background: var(--color-accent); vertical-align: middle; margin-right: var(--space-sm); }
 header { position: sticky; top: 0; z-index: 100; background: rgba(250, 250, 247, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--color-line); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 0; }
-.logo { font-family: var(--font-display); font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; color: var(--color-ink); cursor: pointer; }
+.logo { font-family: var(--font-display); font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; color: var(--color-ink); cursor: pointer; display: inline-flex; align-items: center; gap: 0.6rem; }
 .logo span { color: var(--color-accent); }
+.logo-mark { flex-shrink: 0; width: 28px; height: 28px; }
+.logo-text { line-height: 1; }
+.footer-brand .logo-mark { width: 24px; height: 24px; }
+.footer-brand h3 { display: inline-flex; align-items: center; gap: 0.5rem; }
 nav ul { list-style: none; display: flex; gap: var(--space-md); }
 nav a { font-size: 0.9375rem; font-weight: 500; color: var(--color-ink-soft); position: relative; padding: 0.5rem 0; }
 nav a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 1px; background: var(--color-accent); transition: width 0.3s ease; }
@@ -152,6 +157,11 @@ section { padding: clamp(4rem, 10vw, 7rem) 0; }
 .contact-method-label { font-family: var(--font-mono); font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-muted); margin-bottom: 0.25rem; }
 .contact-method a { font-size: 1.0625rem; color: var(--color-ink); font-weight: 500; }
 .contact-method a:hover { color: var(--color-accent); }
+.contact-method.whatsapp { background: rgba(37, 211, 102, 0.06); padding: var(--space-sm) var(--space-md); margin: var(--space-sm) calc(var(--space-md) * -1) 0; border-top: none; border-radius: 4px; }
+.contact-method.whatsapp a { display: inline-flex; align-items: center; gap: 0.5rem; color: #128C7E; font-weight: 600; }
+.contact-method.whatsapp a:hover { color: #25D366; }
+.contact-method.whatsapp .wa-icon { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: #25D366; color: white; font-size: 0.9rem; flex-shrink: 0; }
+.contact-method.whatsapp .contact-method-label { color: #128C7E; }
 .contact-form { background: var(--color-paper-warm); padding: clamp(2rem, 4vw, 3rem); border-radius: 2px; }
 .form-group { margin-bottom: var(--space-sm); }
 .form-group label { display: block; font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-muted); margin-bottom: 0.5rem; }
@@ -206,7 +216,16 @@ footer { background: var(--color-ink); color: var(--color-paper); padding: var(-
 
 <header>
   <div class="container header-inner">
-    <a class="logo" data-page="home">Datahub<span>.</span>ResearchKE</a>
+    <a class="logo" data-page="home" aria-label="Datahub Analytics and AI Consulting — Home">
+      <svg class="logo-mark" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="10" y="48" width="12" height="25" rx="2" fill="#0B1426"/>
+        <rect x="26" y="34" width="12" height="39" rx="2" fill="#0B1426"/>
+        <rect x="42" y="18" width="12" height="55" rx="2" fill="#C8553D"/>
+        <circle cx="48" cy="18" r="7" fill="#C8553D"/>
+        <circle cx="48" cy="18" r="3.5" fill="#FAFAF7"/>
+      </svg>
+      <span class="logo-text">Datahub<span>.</span></span>
+    </a>
     <nav>
       <ul>
         <li><a data-page="home" class="active">Home</a></li>
@@ -371,7 +390,7 @@ footer { background: var(--color-ink); color: var(--color-paper); padding: var(-
         <div class="founder-text">
           <span class="eyebrow">The practice</span>
           <h2>Built on a decade of <em style="font-style:italic; color:var(--color-accent);">enterprise data leadership.</em></h2>
-          <p>Datahub ResearchKE was founded by Steve Mboroto, a senior data engineer and consultant with over 10 years of experience leading data, analytics and capability work across banking and international development.</p>
+          <p>Datahub Analytics and AI Consulting was founded by Steve Mboroto, a senior data engineer and consultant with over 10 years of experience leading data, analytics and capability work across banking and international development.</p>
           <p>Steve previously led credit risk automation at Standard Chartered Bank across 25 markets in Africa, the Middle East and Asia — work recognized with a CEO Award for Agility and delivering $500K+ in measurable revenue impact. He currently builds the data and reporting infrastructure at Innovations for Poverty Action, a global nonprofit operating across 15+ country offices.</p>
           <div class="founder-credentials">
             <div class="credential"><div class="credential-label">Stack</div><div class="credential-value">Azure · Power BI · Python · SQL · Salesforce</div></div>
@@ -1526,7 +1545,7 @@ footer { background: var(--color-ink); color: var(--color-paper); padding: var(-
         <div>
           <span class="eyebrow eyebrow-line">About the practice</span>
           <h1>A decade of <em>enterprise data leadership.</em> Now independent.</h1>
-          <p class="hero-lead">Datahub ResearchKE is an independent data, AI and capability consulting practice based in Nairobi — founded on the conviction that the value of data isn't in the data, it's in the decisions it makes possible. The same applies to careers.</p>
+          <p class="hero-lead">Datahub Analytics and AI Consulting Limited is an independent practice based in Nairobi — founded on the conviction that the value of data isn't in the data, it's in the decisions it makes possible. The same applies to careers.</p>
         </div>
         <div class="hero-meta">
           <strong>Founder</strong><br>
@@ -1668,8 +1687,15 @@ footer { background: var(--color-ink); color: var(--color-paper); padding: var(-
       <div class="contact-grid">
 
         <div class="contact-info">
-          <h3>Three ways to reach us</h3>
+          <h3>Four ways to reach us</h3>
           <p>Whichever channel you prefer, we'll be in touch within one business day.</p>
+          <div class="contact-method whatsapp">
+            <div class="contact-method-label">WhatsApp · Fastest response</div>
+            <a href="https://wa.me/254725598068?text=Hi%20Steve%2C%20I%20came%20across%20Datahub%20Analytics%20and%20AI%20Consulting%20and%20would%20like%20to%20discuss%20a%20potential%20engagement." target="_blank" rel="noopener">
+              <span class="wa-icon">✓</span>
+              <span>Chat on WhatsApp</span>
+            </a>
+          </div>
           <div class="contact-method">
             <div class="contact-method-label">Email</div>
             <a href="mailto:datahubresearchke@gmail.com">datahubresearchke@gmail.com</a>
@@ -1697,8 +1723,10 @@ footer { background: var(--color-ink); color: var(--color-paper); padding: var(-
           </div>
         </div>
 
-        <form class="contact-form" action="mailto:datahubresearchke@gmail.com" method="post" enctype="text/plain">
+        <form class="contact-form" action="https://formspree.io/f/REPLACE_WITH_YOUR_FORMSPREE_ID" method="POST">
           <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: var(--space-md);">Tell us a bit about it</h3>
+          <input type="hidden" name="_subject" value="New inquiry from Datahub Analytics and AI Consulting website" />
+          <input type="text" name="_gotcha" style="display:none" />
           <div class="form-group">
             <label for="name">Your name</label>
             <input type="text" id="name" name="Name" required />
@@ -1753,8 +1781,17 @@ footer { background: var(--color-ink); color: var(--color-paper); padding: var(-
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <h3>Datahub<span style="color:var(--color-accent-soft);">.</span>ResearchKE</h3>
-        <p>Independent data, AI & capability consulting practice. We turn fragmented data and untapped talent into decision-ready outcomes.</p>
+        <h3>
+          <svg class="logo-mark" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="10" y="48" width="12" height="25" rx="2" fill="#FAFAF7"/>
+            <rect x="26" y="34" width="12" height="39" rx="2" fill="#FAFAF7"/>
+            <rect x="42" y="18" width="12" height="55" rx="2" fill="#C8553D"/>
+            <circle cx="48" cy="18" r="7" fill="#C8553D"/>
+            <circle cx="48" cy="18" r="3.5" fill="#0B1426"/>
+          </svg>
+          <span>Datahub<span style="color:var(--color-accent-soft);">.</span></span>
+        </h3>
+        <p>Datahub Analytics and AI Consulting Limited — an independent data, AI & capability consulting practice. We turn fragmented data and untapped talent into decision-ready outcomes.</p>
       </div>
       <div class="footer-col">
         <h4>Navigate</h4>
@@ -1776,7 +1813,7 @@ footer { background: var(--color-ink); color: var(--color-paper); padding: var(-
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span id="year"></span> Datahub ResearchKE · Nairobi, Kenya</span>
+      <span>© <span id="year"></span> Datahub Analytics and AI Consulting Limited · Nairobi, Kenya</span>
       <span>All rights reserved</span>
     </div>
   </div>
