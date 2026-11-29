@@ -95,28 +95,46 @@
     });
   }
 
-  // contact form -> compose email
+  // contact form: WhatsApp (free wa.me link) or email.
+  // To receive submissions directly instead of opening an email app,
+  // paste a Formspree form ID here (free plan: 50 submissions a month).
+  var FORMSPREE_ID = '';
   var form = document.getElementById('contact-form');
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var status = document.getElementById('cf-status');
+      var via = (e.submitter && e.submitter.getAttribute('data-via')) || 'whatsapp';
+      function say(t) { status.textContent = t; status.classList.add('show'); }
       if (!form.checkValidity()) {
         var bad = form.querySelector(':invalid');
-        status.textContent = 'Please add your name, a valid email and a short message.';
-        status.classList.add('show');
+        say('Please add your name, a valid email and a short message.');
         if (bad) bad.focus();
         return;
       }
       var d = new FormData(form);
-      var subject = 'Enquiry: ' + d.get('topic') + ' (' + d.get('name') + ')';
       var body = 'Name: ' + d.get('name') + '\nEmail: ' + d.get('email') +
         (d.get('org') ? '\nOrganisation: ' + d.get('org') : '') +
         '\nTopic: ' + d.get('topic') + '\n\n' + d.get('message');
+      if (via === 'whatsapp') {
+        window.open('https://wa.me/254725598068?text=' + encodeURIComponent('Hi Steve,\n\n' + body), '_blank', 'noopener');
+        say('WhatsApp should open with your message ready. Press send there to reach Steve.');
+        return;
+      }
+      if (FORMSPREE_ID) {
+        say('Sending…');
+        fetch('https://formspree.io/f/' + FORMSPREE_ID, { method: 'POST', body: d, headers: { Accept: 'application/json' } })
+          .then(function (r) {
+            if (!r.ok) throw new Error();
+            form.reset(); say('Thanks. Your message has been sent, and Steve will reply within one business day.');
+          })
+          .catch(function () { say('That did not send. Please email datahubresearchke@gmail.com or use WhatsApp.'); });
+        return;
+      }
+      var subject = 'Enquiry: ' + d.get('topic') + ' (' + d.get('name') + ')';
       window.location.href = 'mailto:datahubresearchke@gmail.com?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      status.textContent = 'Your email app should open with the message ready. If nothing happens, email datahubresearchke@gmail.com or use WhatsApp.';
-      status.classList.add('show');
+      say('Your email app should open with the message ready. If nothing happens, email datahubresearchke@gmail.com.');
     });
   }
 
