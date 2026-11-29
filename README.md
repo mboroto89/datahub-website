@@ -13,6 +13,7 @@ Datahub Analytics and AI Consulting helps development organizations, financial i
 ## What's in this repo
 
 - `index.html` — the entire single-file website (all pages, styles, logo and scripts in one file)
+- `demos/rent-ops/index.html` — live Rent Ops demo dashboard (sample data only), linked from the Rent Ops case study
 - `README.md` — this file
 - `.gitignore` — standard Git ignore rules
 
